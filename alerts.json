@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:48:00.569Z",
+  "lastUpdated": "2026-12-02T03:44:36.952Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -34,7 +34,7 @@
       "source": "atm",
       "type": "disruption",
       "title": "Sant’Ambrogio e Immacolata: servizi potenziati, orari e deviazioni",
-      "description": "Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Da sabato 5 a martedì 8 ",
+      "description": "English Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Da sabato 5 a ma",
       "startDate": "2026-11-30T08:07:00.000Z",
       "endDate": null,
       "affectedServices": [
@@ -96,21 +96,6 @@
     },
     {
       "source": "atm",
-      "type": "works",
-      "title": "Bus 58, 76 e NM1: fermata sospesa",
-      "description": "Ci sono lavori stradali. I bus verso Baggio via Noale (bus 58), Quinto Rom ano (bus 76) e Cairoli (bus NM1) deviano e saltano la fermata via Bagarotti/via Da Rosciate. Usate la fermata provvisoria qualche metro più avanti.",
-      "startDate": "2026-11-24T11:04:18.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus58,76eNM1fermatasospesa1126.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-24-bus-58-76-e-nm1-fermata-sospesa"
-    },
-    {
-      "source": "atm",
       "type": "disruption",
       "title": "Linee 2, 4 e 70: fermata sospesa",
       "description": "È in programma la posa della pensilina alla fermata. La fermata piazza Baiamonti verso Negrelli (tram 2), verso Cairoli M1 (tram 4) e verso Monumentale M5 (bus 70) è sospesa il 2 dicembre, dopo le 22. Usate le fermate prima o dopo delle linee 2 e 4: via Farini/via Ferrari via Montello",
@@ -154,18 +139,18 @@
     },
     {
       "source": "atm",
-      "type": "works",
-      "title": "Bus 76 e Q76: fermata spostata",
-      "description": "Ci sono lavori stradali. La fermata via Bagarotti/via Gazzoli in direzione Bisceglie M1(bus 76) e in direzione via Val D'Intelvi (Q76) è spostata 30 metri più avanti.",
-      "startDate": "2026-11-30T15:32:48.000Z",
+      "type": "disruption",
+      "title": "Tram 1: deviazione",
+      "description": "Lunedì 7 dicembre c’è la Prima alla Scala. Dalle 13 fino al termine del servizio i tram della linea 1 non passano tra Cordusio e Repubblica. Fanno servizio su due tratte separate: Greco-Repubblica . Da Greco arrivano alla fermata Repubblica M3. Poi continuano in viale Monte Santo, via Galilei e via Filzi. Fanno capolinea in piazza Quattro Novembre (Centrale M2 M3). Roserio-Broletto. Da Roserio arrivano fino alla fermata di via Broletto (Cordusio M1). Poi continuano per Cordusio, via Orefici, via",
+      "startDate": "2026-12-01T13:41:55.000Z",
       "endDate": null,
       "affectedServices": [
         "M1"
       ],
       "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus76eQ76.aspx",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram1deviazione 7_12_26.aspx",
       "guaranteedBands": null,
-      "id": "atm-2026-11-30-bus-76-e-q76-fermata-spostata"
+      "id": "atm-2026-12-01-tram-1-deviazione"
     }
   ]
 }
