@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:44:36.952Z",
+  "lastUpdated": "2026-12-03T08:24:14.647Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -96,34 +96,6 @@
     },
     {
       "source": "atm",
-      "type": "disruption",
-      "title": "Linee 2, 4 e 70: fermata sospesa",
-      "description": "È in programma la posa della pensilina alla fermata. La fermata piazza Baiamonti verso Negrelli (tram 2), verso Cairoli M1 (tram 4) e verso Monumentale M5 (bus 70) è sospesa il 2 dicembre, dopo le 22. Usate le fermate prima o dopo delle linee 2 e 4: via Farini/via Ferrari via Montello",
-      "startDate": "2026-11-26T19:56:55.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Linee2,4e70fermatasospesa.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-26-linee-2-4-e-70-fermata-sospesa"
-    },
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Bus 201 e 328: deviazione",
-      "description": "Domenica 13 dicembre è in programma la chiusura di viale Lombardia. Le linee cambiano percorso e feramte a Rozzano. Bus 201 Solo verso Rozzano/via Alberelle, deviano e saltano le fermate in viale Lombardia. Passano e fermano in via Torino, via Gramsci, via Roma, viale Lazio, via Cabrini e viale Romagna. Bus 328 Verso Pieve Emanuele/Stazione, i bus deviano e saltano le fermate di via Roma e viale Lombardia. Passano e fermano in viale Lazio e viale Romagna. Verso Assago Forum M2, i bus deviano e s",
-      "startDate": "2026-11-27T11:09:38.000Z",
-      "endDate": null,
-      "affectedServices": [],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus201e328deviazione13dicembre.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-27-bus-201-e-328-deviazione"
-    },
-    {
-      "source": "atm",
       "type": "works",
       "title": "Filobus 91: fermata spostata",
       "description": "Sono in programma lavori stradali in viale Renato Serra. Dalle 10 del 16 alle 10 del 21 dicembre, i filobus verso Lotto M1 M5 deviano e saltano la fermata viale Serra/via Traiano. Usate la fermata provvisoria qualche metro indietro, al numero civico 65.",
@@ -151,6 +123,19 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram1deviazione 7_12_26.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-01-tram-1-deviazione"
+    },
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Bus 201 e 328: deviano a Rozzano",
+      "description": "Domenica 13 e 20 dicembre viale Lombardia chiude al traffico. I bus cambiano percorso e fermate. Bus 201 Solo verso Rozzano (via Alberelle) , i bus deviano e saltano le fermate in viale Lombardia. Quando deviano, fermano in via Torino, via Gramsci, via Roma, viale Lazio, via Cabrini e viale Romagna. Bus 328 Verso Pieve Emanuele/Stazione , i bus deviano e saltano le fermate di via Roma e viale Lombardia. Quando deviano, fermano in viale Lazio e viale Romagna. Verso Assago Forum , i bus deviano e ",
+      "startDate": "2026-12-02T11:21:38.000Z",
+      "endDate": null,
+      "affectedServices": [],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus201e328.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-02-bus-201-e-328-deviano-a-rozzano"
     }
   ]
 }
