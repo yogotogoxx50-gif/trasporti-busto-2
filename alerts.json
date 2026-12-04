@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T08:24:14.647Z",
+  "lastUpdated": "2026-12-04T15:28:53.634Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -34,7 +34,7 @@
       "source": "atm",
       "type": "disruption",
       "title": "Sant’Ambrogio e Immacolata: servizi potenziati, orari e deviazioni",
-      "description": "English Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Da sabato 5 a ma",
+      "description": "English Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. E la M2 chiude più tardi per il concerto de Il Volo al Forum di Assago . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più tr",
       "startDate": "2026-11-30T08:07:00.000Z",
       "endDate": null,
       "affectedServices": [
@@ -81,21 +81,6 @@
     },
     {
       "source": "atm",
-      "type": "disruption",
-      "title": "Bus 47 e 95: deviazioni",
-      "description": "Venerdì 11 dicembre, è prevista la posa di una piattaforma aerea in via Tosi. Dalle 7 alle 19 i bus verso Bisceglie M1 fanno normale servizio fino a via Schievano. Poi non girano in via Tosi, ma continuano in via Ettore Ponti, dove fermano ai civici 34 e 54. Riprendono il solito percorso da via Santa Rita da Cascia. Saltano le fermate: piazza Bilbao via Watt/via Tosi via Watt/piazza Ohm piazza Ohm. Verso Romolo M2, i bus non cambiano percorso.",
-      "startDate": "2026-11-19T10:45:58.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus47e95fermatespostate1126.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-19-bus-47-e-95-deviazioni"
-    },
-    {
-      "source": "atm",
       "type": "works",
       "title": "Filobus 91: fermata spostata",
       "description": "Sono in programma lavori stradali in viale Renato Serra. Dalle 10 del 16 alle 10 del 21 dicembre, i filobus verso Lotto M1 M5 deviano e saltano la fermata viale Serra/via Traiano. Usate la fermata provvisoria qualche metro indietro, al numero civico 65.",
@@ -136,6 +121,52 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus201e328.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-02-bus-201-e-328-deviano-a-rozzano"
+    },
+    {
+      "source": "atm",
+      "type": "works",
+      "title": "Tram 2 e 4: fermata sospesa",
+      "description": "Sono in programma lavori in viale Montello. Il 14 dicembre dalle 9 alle 12 , la fermata piazza Lega Lombarda verso Negrelli (tram 2) e verso Cairoli M1 (tram 4) è sospesa. Usate le fermate prima o dopo: Viale Montello Arena",
+      "startDate": "2026-12-04T14:49:22.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram2e4fermatasospesa.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-04-tram-2-e-4-fermata-sospesa"
+    },
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Allianz MiCo: come arrivare con i mezzi pubblici",
+      "description": "In questa pagina trovate tutte le informazioni per raggiungere l’Allianz MiCo con i mezzi pubblici. Gli ingressi del centro congressi sono a pochi passi dalla stazione metropolitana di Portello. All’Allianz MiCo in metro, bus o bici Metropolitana M5 (la Lilla), stazione di Portello. Mappa delle metropolitane Bus 48, 68, 78. Mappa di tutte le linee Biciclette in condivisione: stazioni Vigliani-Scarampo, Teodorico-Gattamelata. Mappa di tutte le stazioni Bikemi Evitate la coda per il biglietto. Si ",
+      "startDate": "2026-12-04T14:55:34.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "ATM"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/AtmNews/AtmInforma/Pagine/AllianzMiCo.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-04-allianz-mico-come-arrivare-con-i-mezzi-p"
+    },
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Rho Fiera Milano: come arrivare con i mezzi pubblici",
+      "description": "In questa pagina trovate tutte le informazioni per raggiungere la fiera a Rho con i mezzi pubblici. Raggiungere Rho Fiera da Milano, con la metropolitana o le linee S Dal centro di Milano arrivate direttamente a Rho Fiera con la linea M1, capolinea Rho Fieramilano ( mappa di tutte le metropolitane ) Potete raggiungere Rho Fiera anche con le linee ferroviarie suburbane (linee S) , oppure con i treni regionali ( linee e orari sul sito di Trenord ) Per Rho Fiera non vale l’abbonamento urbano Sia su",
+      "startDate": "2026-12-04T15:07:28.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1",
+        "Trenord"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/AtmNews/AtmInforma/Pagine/RhoFieraMilano.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-04-rho-fiera-milano-come-arrivare-con-i-mez"
     }
   ]
 }
