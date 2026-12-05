@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:28:53.634Z",
+  "lastUpdated": "2026-12-05T15:58:52.445Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -17,21 +17,6 @@
     },
     {
       "source": "atm",
-      "type": "strike",
-      "title": "Sciopero generale nazionale venerdì 4 dicembre",
-      "description": "Venerdì 4 dicembre i sindacati USB e AL COBAS e altre organizzazioni sindacali autonome e di base hanno proclamato uno sciopero generale a livello nazionale che potrebbe avere conseguenze sul servizio delle nostre linee. Linee ATM Le nostre linee potrebbero non essere garantite dalle 8:45 alle 15 e dopo le 18, fino al termine del servizio . Funicolare Como-Brunate Il servizio potrebbe non essere garantito dalle 8:30 alle 16:30 e dopo le 19:30, fino al termine del servizio . Motivazioni dei sinda",
-      "startDate": "2026-11-29T13:53:58.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "ATM"
-      ],
-      "severity": "high",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sciopero4dic.aspx",
-      "guaranteedBands": "inizio servizio-08:45, 15:00-18:00",
-      "id": "atm-2026-11-29-sciopero-generale-nazionale-venerd-4-dic"
-    },
-    {
-      "source": "atm",
       "type": "disruption",
       "title": "Sant’Ambrogio e Immacolata: servizi potenziati, orari e deviazioni",
       "description": "English Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. E la M2 chiude più tardi per il concerto de Il Volo al Forum di Assago . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più tr",
@@ -44,40 +29,6 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sant’AmbrogioeImmacolataservizipotenziati,orariedeviazioni.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-11-30-sant-ambrogio-e-immacolata-servizi-poten"
-    },
-    {
-      "source": "trenord",
-      "type": "strike",
-      "title": "Sciopero nazionale del 3-4 dicembre 2026",
-      "description": "Sciopero nazionale del 3-4 dicembre 2026",
-      "startDate": "2026-12-04T00:00:00.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "Trenord",
-        "ATM",
-        "Movibus"
-      ],
-      "severity": "high",
-      "url": "https://www.trenord.it/news/trenord-informa/avvisi/sciopero",
-      "guaranteedBands": "06:00-09:00, 18:00-21:00",
-      "id": "trenord-2026-12-04-sciopero-nazionale-del-3-4-dicembre-2026"
-    },
-    {
-      "source": "trenord",
-      "type": "strike",
-      "title": "Sciopero Nazionale dalle ore 21.00 del 3 dicembre alle ore 21:00 del 4 dicembre 2026 che potrà gener",
-      "description": "Sciopero Nazionale dalle ore 21.00 del 3 dicembre alle ore 21:00 del 4 dicembre 2026 che potrà generare ripercussioni sulla circolazione ferroviaria in Lombardia.",
-      "startDate": "2026-12-04T00:00:00.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "Trenord",
-        "ATM",
-        "Movibus"
-      ],
-      "severity": "high",
-      "url": "https://www.trenord.it/news/trenord-informa/avvisi/sciopero",
-      "guaranteedBands": "06:00-09:00, 18:00-21:00",
-      "id": "trenord-2026-12-04-sciopero-nazionale-dalle-ore-21-00-del-3"
     },
     {
       "source": "atm",
@@ -141,7 +92,7 @@
       "source": "atm",
       "type": "disruption",
       "title": "Allianz MiCo: come arrivare con i mezzi pubblici",
-      "description": "In questa pagina trovate tutte le informazioni per raggiungere l’Allianz MiCo con i mezzi pubblici. Gli ingressi del centro congressi sono a pochi passi dalla stazione metropolitana di Portello. All’Allianz MiCo in metro, bus o bici Metropolitana M5 (la Lilla), stazione di Portello. Mappa delle metropolitane Bus 48, 68, 78. Mappa di tutte le linee Biciclette in condivisione: stazioni Vigliani-Scarampo, Teodorico-Gattamelata. Mappa di tutte le stazioni Bikemi Evitate la coda per il biglietto. Si ",
+      "description": "English version In questa pagina trovate tutte le informazioni per raggiungere l’Allianz MiCo con i mezzi pubblici. Gli ingressi del centro congressi sono a pochi passi dalla stazione metropolitana di Portello. All’Allianz MiCo in metro, bus o bici Metropolitana M5 (la Lilla), stazione di Portello. Mappa delle metropolitane Bus 48, 68, 78. Mappa di tutte le linee Biciclette in condivisione: stazioni Vigliani-Scarampo, Teodorico-Gattamelata. Mappa di tutte le stazioni Bikemi Evitate la coda per i",
       "startDate": "2026-12-04T14:55:34.000Z",
       "endDate": null,
       "affectedServices": [
@@ -156,7 +107,7 @@
       "source": "atm",
       "type": "disruption",
       "title": "Rho Fiera Milano: come arrivare con i mezzi pubblici",
-      "description": "In questa pagina trovate tutte le informazioni per raggiungere la fiera a Rho con i mezzi pubblici. Raggiungere Rho Fiera da Milano, con la metropolitana o le linee S Dal centro di Milano arrivate direttamente a Rho Fiera con la linea M1, capolinea Rho Fieramilano ( mappa di tutte le metropolitane ) Potete raggiungere Rho Fiera anche con le linee ferroviarie suburbane (linee S) , oppure con i treni regionali ( linee e orari sul sito di Trenord ) Per Rho Fiera non vale l’abbonamento urbano Sia su",
+      "description": "English version In questa pagina trovate tutte le informazioni per raggiungere la fiera a Rho con i mezzi pubblici. Raggiungere Rho Fiera da Milano, con la metropolitana o le linee S Dal centro di Milano arrivate direttamente a Rho Fiera con la linea M1, capolinea Rho Fieramilano ( mappa di tutte le metropolitane ) Potete raggiungere Rho Fiera anche con le linee ferroviarie suburbane (linee S) , oppure con i treni regionali ( linee e orari sul sito di Trenord ) Per Rho Fiera non vale l’abbonamen",
       "startDate": "2026-12-04T15:07:28.000Z",
       "endDate": null,
       "affectedServices": [
