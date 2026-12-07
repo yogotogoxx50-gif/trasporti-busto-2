@@ -1,20 +1,7 @@
 {
-  "lastUpdated": "2026-12-06T16:00:20.752Z",
+  "lastUpdated": "2026-12-07T20:19:36.095Z",
   "windowDays": 14,
   "alerts": [
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Bus 47, 95, 321, 323, 324, 325 e 351: cambiamenti alle fermate",
-      "description": "Abbiamo riposizionato alcune fermate in via Lodovico il Moro, viale Resistenza e via Martinelli, con l'obiettivo di migliorare la corrispondenza tra le linee. Bus 47, 324 e 325 La fermata di San Cristoforo, verso Romolo , è spostata 40 metri più avanti, dopo l'incrocio. Bus 95 La fermata via Lodovico il Moro/via Merula, verso San Cristoforo , è cancellata. I bus fermano qualche metro più avanti Bus 324 La fermata via Lodovico il Moro/via San Colombano, verso Bisceglie , è cancellata. I bus si fe",
-      "startDate": "2026-11-26T20:19:31.000Z",
-      "endDate": null,
-      "affectedServices": [],
-      "severity": "high",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/FermateSanCristoforo.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-26-bus-47-95-321-323-324-325-e-351-cambiame"
-    },
     {
       "source": "atm",
       "type": "disruption",
@@ -29,36 +16,6 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sant’AmbrogioeImmacolataservizipotenziati,orariedeviazioni.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-11-30-sant-ambrogio-e-immacolata-servizi-poten"
-    },
-    {
-      "source": "atm",
-      "type": "works",
-      "title": "Filobus 91: fermata spostata",
-      "description": "Sono in programma lavori stradali in viale Renato Serra. Dalle 10 del 16 alle 10 del 21 dicembre, i filobus verso Lotto M1 M5 deviano e saltano la fermata viale Serra/via Traiano. Usate la fermata provvisoria qualche metro indietro, al numero civico 65.",
-      "startDate": "2026-11-30T12:44:15.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Filobus91fermataspostata1126.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-30-filobus-91-fermata-spostata"
-    },
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Tram 1: deviazione",
-      "description": "Lunedì 7 dicembre c’è la Prima alla Scala. Dalle 13 fino al termine del servizio i tram della linea 1 non passano tra Cordusio e Repubblica. Fanno servizio su due tratte separate: Greco-Repubblica . Da Greco arrivano alla fermata Repubblica M3. Poi continuano in viale Monte Santo, via Galilei e via Filzi. Fanno capolinea in piazza Quattro Novembre (Centrale M2 M3). Roserio-Broletto. Da Roserio arrivano fino alla fermata di via Broletto (Cordusio M1). Poi continuano per Cordusio, via Orefici, via",
-      "startDate": "2026-12-01T13:41:55.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram1deviazione 7_12_26.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-01-tram-1-deviazione"
     },
     {
       "source": "atm",
