@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T20:19:36.095Z",
+  "lastUpdated": "2026-12-08T19:10:25.064Z",
   "windowDays": 14,
   "alerts": [
     {
       "source": "atm",
       "type": "disruption",
-      "title": "Sant’Ambrogio e Immacolata: servizi potenziati, orari e deviazioni",
-      "description": "English Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. E la M2 chiude più tardi per il concerto de Il Volo al Forum di Assago . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più tr",
+      "title": "Immacolata: servizi potenziati, orari e deviazioni",
+      "description": "English Fino a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Fino a martedì 8 dicembre anche la M2 e la M3 sono potenziate rispetto ",
       "startDate": "2026-11-30T08:07:00.000Z",
       "endDate": null,
       "affectedServices": [
@@ -15,7 +15,7 @@
       "severity": "high",
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sant’AmbrogioeImmacolataservizipotenziati,orariedeviazioni.aspx",
       "guaranteedBands": null,
-      "id": "atm-2026-11-30-sant-ambrogio-e-immacolata-servizi-poten"
+      "id": "atm-2026-11-30-immacolata-servizi-potenziati-orari-e-de"
     },
     {
       "source": "atm",
