@@ -1,35 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T19:10:25.064Z",
+  "lastUpdated": "2026-12-09T21:52:35.184Z",
   "windowDays": 14,
   "alerts": [
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Immacolata: servizi potenziati, orari e deviazioni",
-      "description": "English Fino a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Fino a martedì 8 dicembre anche la M2 e la M3 sono potenziate rispetto ",
-      "startDate": "2026-11-30T08:07:00.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "high",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sant’AmbrogioeImmacolataservizipotenziati,orariedeviazioni.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-11-30-immacolata-servizi-potenziati-orari-e-de"
-    },
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Bus 201 e 328: deviano a Rozzano",
-      "description": "Domenica 13 e 20 dicembre viale Lombardia chiude al traffico. I bus cambiano percorso e fermate. Bus 201 Solo verso Rozzano (via Alberelle) , i bus deviano e saltano le fermate in viale Lombardia. Quando deviano, fermano in via Torino, via Gramsci, via Roma, viale Lazio, via Cabrini e viale Romagna. Bus 328 Verso Pieve Emanuele/Stazione , i bus deviano e saltano le fermate di via Roma e viale Lombardia. Quando deviano, fermano in viale Lazio e viale Romagna. Verso Assago Forum , i bus deviano e ",
-      "startDate": "2026-12-02T11:21:38.000Z",
-      "endDate": null,
-      "affectedServices": [],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus201e328.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-02-bus-201-e-328-deviano-a-rozzano"
-    },
     {
       "source": "atm",
       "type": "works",
@@ -75,6 +47,21 @@
       "url": "https://www.atm.it/it/AtmNews/AtmInforma/Pagine/RhoFieraMilano.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-04-rho-fiera-milano-come-arrivare-con-i-mez"
+    },
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Bus 50: fermata sospesa",
+      "description": "È prevista la posa di un’autoscala. La fermata Sant’ Ambrogio M2 M4, verso Cairoli M1, è sospesa giovedì 17 dicembre dalle 7:30 alle 18:30. Usate la fermata provvisoria qualche metro più avanti, in via De Togni 21.",
+      "startDate": "2026-12-09T08:00:51.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus50fermatasospesa9_12.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-09-bus-50-fermata-sospesa"
     }
   ]
 }
