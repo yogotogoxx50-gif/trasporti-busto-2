@@ -1,22 +1,7 @@
 {
-  "lastUpdated": "2026-12-10T23:38:32.096Z",
+  "lastUpdated": "2026-12-11T23:59:04.060Z",
   "windowDays": 14,
   "alerts": [
-    {
-      "source": "atm",
-      "type": "works",
-      "title": "Tram 2 e 4: fermata sospesa",
-      "description": "Sono in programma lavori in viale Montello. Il 14 dicembre dalle 9 alle 12 , la fermata piazza Lega Lombarda verso Negrelli (tram 2) e verso Cairoli M1 (tram 4) è sospesa. Usate le fermate prima o dopo: Viale Montello Arena",
-      "startDate": "2026-12-04T14:49:22.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram2e4fermatasospesa.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-04-tram-2-e-4-fermata-sospesa"
-    },
     {
       "source": "atm",
       "type": "disruption",
@@ -51,21 +36,6 @@
     {
       "source": "atm",
       "type": "disruption",
-      "title": "Bus 50: fermata sospesa",
-      "description": "È prevista la posa di un’autoscala. La fermata Sant’ Ambrogio M2 M4, verso Cairoli M1, è sospesa giovedì 17 dicembre dalle 7:30 alle 18:30. Usate la fermata provvisoria qualche metro più avanti, in via De Togni 21.",
-      "startDate": "2026-12-09T08:00:51.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus50fermatasospesa9_12.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-09-bus-50-fermata-sospesa"
-    },
-    {
-      "source": "atm",
-      "type": "disruption",
       "title": "Bus 321: devia a Buccinasco",
       "description": "Domenica 20 dicembre è in programma una festa di quartiere a Buccinasco. Dall'inizio del servizio fino alle 20:30, nelle due direzioni , i bus deviano dopo la fermata di via Lario (verso Assago) e quella di via Lomellina/via Cervi (verso Milano). Passano in via Don Minzoni (dove fermano alle stesse fermate del bus 351) e in viale Lombardia.",
       "startDate": "2026-12-10T14:41:53.000Z",
@@ -75,6 +45,21 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus321Buccinasco.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-10-bus-321-devia-a-buccinasco"
+    },
+    {
+      "source": "atm",
+      "type": "works",
+      "title": "Bus 35, 40 e 41: fermata spostata",
+      "description": "Lavori stradali in via Litta Modignani. Dalle 8:30 di venerdì 18 dicembre per circa 45 giorni , la fermata Litta Modignani/Bovisasca verso Molino Dorino M1 (linea 35) , Bonola M1 (linea 40) e Bovisasca (linea 41 ) viene spostata indietro di circa 60 metri.",
+      "startDate": "2026-12-11T15:25:33.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/bus354041fermsos.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-11-bus-35-40-e-41-fermata-spostata"
     }
   ]
 }
