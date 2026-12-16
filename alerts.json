@@ -1,51 +1,7 @@
 {
-  "lastUpdated": "2026-12-16T02:41:57.248Z",
+  "lastUpdated": "2026-12-16T17:39:31.720Z",
   "windowDays": 14,
   "alerts": [
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Bus 201 e 328: deviano a Rozzano",
-      "description": "Domenica 13 e 20 dicembre viale Lombardia chiude al traffico. I bus cambiano percorso e fermate. Bus 201 Solo verso Rozzano (via Alberelle) , i bus deviano e saltano le fermate in viale Lombardia. Quando deviano, fermano in via Torino, via Gramsci, via Roma, viale Lazio, via Cabrini e viale Romagna. Bus 328 Verso Pieve Emanuele/Stazione , i bus deviano e saltano le fermate di via Roma e viale Lombardia. Quando deviano, fermano in viale Lazio e viale Romagna. Verso Assago Forum , i bus deviano e ",
-      "startDate": "2026-12-02T11:21:38.000Z",
-      "endDate": null,
-      "affectedServices": [],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus201e328.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-02-bus-201-e-328-deviano-a-rozzano"
-    },
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Allianz MiCo: come arrivare con i mezzi pubblici",
-      "description": "English version In questa pagina trovate tutte le informazioni per raggiungere l’Allianz MiCo con i mezzi pubblici. Gli ingressi del centro congressi sono a pochi passi dalla stazione metropolitana di Portello. All’Allianz MiCo in metro, bus o bici Metropolitana M5 (la Lilla), stazione di Portello. Mappa delle metropolitane Bus 48, 68, 78. Mappa di tutte le linee Biciclette in condivisione: stazioni Vigliani-Scarampo, Teodorico-Gattamelata. Mappa di tutte le stazioni Bikemi Evitate la coda per i",
-      "startDate": "2026-12-04T14:55:34.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "ATM"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/AtmNews/AtmInforma/Pagine/AllianzMiCo.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-04-allianz-mico-come-arrivare-con-i-mezzi-p"
-    },
-    {
-      "source": "atm",
-      "type": "disruption",
-      "title": "Rho Fiera Milano: come arrivare con i mezzi pubblici",
-      "description": "English version In questa pagina trovate tutte le informazioni per raggiungere la fiera a Rho con i mezzi pubblici. Raggiungere Rho Fiera da Milano, con la metropolitana o le linee S Dal centro di Milano arrivate direttamente a Rho Fiera con la linea M1, capolinea Rho Fieramilano ( mappa di tutte le metropolitane ) Potete raggiungere Rho Fiera anche con le linee ferroviarie suburbane (linee S) , oppure con i treni regionali ( linee e orari sul sito di Trenord ) Per Rho Fiera non vale l’abbonamen",
-      "startDate": "2026-12-04T15:07:28.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1",
-        "Trenord"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/AtmNews/AtmInforma/Pagine/RhoFieraMilano.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-04-rho-fiera-milano-come-arrivare-con-i-mez"
-    },
     {
       "source": "atm",
       "type": "disruption",
