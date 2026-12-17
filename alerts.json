@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T17:39:31.720Z",
+  "lastUpdated": "2026-12-17T13:52:28.130Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -29,6 +29,36 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/bus354041fermsos.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-11-bus-35-40-e-41-fermata-spostata"
+    },
+    {
+      "source": "atm",
+      "type": "works",
+      "title": "Bus 40, 68 e 69: fermata spostata",
+      "description": "Sono in corso lavori stradali. La fermata Uruguay M1 verso Niguarda (bus 40), verso Bonola M1 (bus 68) e verso piazza Firenze (bus 69) è spostata. Usate la fermata provvisoria in via Omodeo, dopo via Brocchi.",
+      "startDate": "2026-12-17T07:18:50.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus40,68e69fermataspostata.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-17-bus-40-68-e-69-fermata-spostata"
+    },
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Bus 76: deviazione",
+      "description": "Martedì 22 dicembre è in programma lo smontaggio di una gru in via Tofano. Dalle 7 alle 19 , i bus verso Quinto Romano deviano da via Togni/via San Romanello fino al capolinea piazza Madonna della Provvidenza. Da qui ripartono verso Bisceglie M1. Fermate sospese Via Caldera 111 (nelle due direzioni) Via Tofano/via Ferrieri (nelle due direzioni) Via Di Vittorio/piazza Madonna della Provvidenza (verso Quinto Romano)",
+      "startDate": "2026-12-17T07:39:23.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus76deviazione.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-17-bus-76-deviazione"
     }
   ]
 }
