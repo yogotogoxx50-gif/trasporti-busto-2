@@ -1,22 +1,7 @@
 {
-  "lastUpdated": "2026-12-18T13:28:55.593Z",
+  "lastUpdated": "2026-12-19T12:51:10.185Z",
   "windowDays": 14,
   "alerts": [
-    {
-      "source": "atm",
-      "type": "works",
-      "title": "Bus 35, 40 e 41: fermata spostata",
-      "description": "Lavori stradali in via Litta Modignani. Dalle 8:30 di venerdì 18 dicembre per circa 45 giorni , la fermata Litta Modignani/Bovisasca verso Molino Dorino M1 (linea 35) , Bonola M1 (linea 40) e Bovisasca (linea 41 ) viene spostata indietro di circa 60 metri.",
-      "startDate": "2026-12-11T15:25:33.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/bus354041fermsos.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-11-bus-35-40-e-41-fermata-spostata"
-    },
     {
       "source": "atm",
       "type": "works",
