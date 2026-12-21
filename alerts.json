@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-20T12:56:40.845Z",
+  "lastUpdated": "2026-12-21T16:25:19.720Z",
   "windowDays": 14,
   "alerts": [
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Bus 54 e 55: fermata cancellata",
+      "description": "La fermata via Pisani Dossi/via Crescenzago verso Cascina Gobba M2 (bus 54) e verso Loreto M1 M2 (bus 55) è cancellata . Usate la nuova fermata, qualche metro più indietro, in via Crescenzago, di fronte al civico 13.",
+      "startDate": "2026-12-21T14:09:07.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "high",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus54e55fermatacancellata.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-21-bus-54-e-55-fermata-cancellata"
+    },
     {
       "source": "atm",
       "type": "works",
