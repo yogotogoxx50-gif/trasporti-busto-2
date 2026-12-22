@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T16:25:19.720Z",
+  "lastUpdated": "2026-12-22T14:41:46.376Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -46,6 +46,36 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus76deviazione.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-17-bus-76-deviazione"
+    },
+    {
+      "source": "atm",
+      "type": "disruption",
+      "title": "Concerto di Capodanno: metro e parcheggi fino a tarda notte. Chiusure e deviazioni",
+      "description": "Giovedì 31 dicembre c’è il concerto di Capodanno in piazza Duomo. In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. La stazione Duomo chiude dalle 17:30 Dalle 17:30 circa i treni di M1 e M3 saltano Duomo. La stazione chiude su disposizione delle autorità di pubblica sicurezza. Per cambiare linea usate Centrale, Loreto o Cadorna. Per raggiungere piazza Duomo scendete alle stazioni vicine di Cordusio, San Babila, Montenapoleone o Missori . ( mappa delle linee) Le metropoli",
+      "startDate": "2026-12-21T10:02:16.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/ConcertodiCapodannochiusureedeviazioniMetropolitaneealcuniparcheggiapertifinoatardanotte.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-21-concerto-di-capodanno-metro-e-parcheggi-"
+    },
+    {
+      "source": "atm",
+      "type": "works",
+      "title": "Bus 60, N25 e N26: deviazione",
+      "description": "Sono in programma lavori di stradali in via Castel Morrone. Le linee cambiano percorso e fermate da lunedì 11 gennaio. Bus 60 e N26 Verso Duomo M1 M3 (linea 60) e verso Cadorna M1 M2 (linea N26), dalla fermata via Plinio/via Eustachi devia e riprende il solito percorso dalla fermata corso Indipendenza/via Bronzetti. Bus 60 e N25 Verso Zara M3 M5 (linea 60) e verso Centrale M2 M3 (linea N25), dalla fermata via Castel Morrone/via Modena devia e riprende il solito percorso dalla fermata via Plinio/",
+      "startDate": "2026-12-22T10:56:53.000Z",
+      "endDate": null,
+      "affectedServices": [
+        "M1"
+      ],
+      "severity": "low",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus60,N25eN26deviazione11gennaio.aspx",
+      "guaranteedBands": null,
+      "id": "atm-2026-12-22-bus-60-n25-e-n26-deviazione"
     }
   ]
 }
