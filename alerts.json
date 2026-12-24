@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T14:29:15.270Z",
+  "lastUpdated": "2026-12-24T14:29:51.474Z",
   "windowDays": 14,
   "alerts": [
     {
@@ -16,21 +16,6 @@
       "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus54e55fermatacancellata.aspx",
       "guaranteedBands": null,
       "id": "atm-2026-12-21-bus-54-e-55-fermata-cancellata"
-    },
-    {
-      "source": "atm",
-      "type": "works",
-      "title": "Bus 40, 68 e 69: fermata spostata",
-      "description": "Sono in corso lavori stradali. La fermata Uruguay M1 verso Niguarda (bus 40), verso Bonola M1 (bus 68) e verso piazza Firenze (bus 69) è spostata. Usate la fermata provvisoria in via Omodeo, dopo via Brocchi.",
-      "startDate": "2026-12-17T07:18:50.000Z",
-      "endDate": null,
-      "affectedServices": [
-        "M1"
-      ],
-      "severity": "low",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus40,68e69fermataspostata.aspx",
-      "guaranteedBands": null,
-      "id": "atm-2026-12-17-bus-40-68-e-69-fermata-spostata"
     },
     {
       "source": "atm",
