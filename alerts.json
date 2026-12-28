@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-27T14:05:22.448Z",
+  "lastUpdated": "2026-12-28T17:21:12.504Z",
   "windowDays": 14,
   "alerts": [
     {
       "source": "atm",
       "type": "disruption",
-      "title": "Bus 54 e 55: fermata cancellata",
-      "description": "La fermata via Pisani Dossi/via Crescenzago verso Cascina Gobba M2 (bus 54) e verso Loreto M1 M2 (bus 55) è cancellata . Usate la nuova fermata, qualche metro più indietro, in via Crescenzago, di fronte al civico 13.",
-      "startDate": "2026-12-21T14:09:07.000Z",
+      "title": "Orari e servizi durante le feste",
+      "description": "In questa pagina trovate tutto quello che c’è da sapere per spostarsi con i mezzi pubblici fino all’Epifania. La notte del 31 dicembre le metropolitane e alcuni parcheggi sono aperti fino a tarda notte in occasione del concerto in piazza Duomo. La notte di San Silvestro le metropolitane restano aperte fino alle 2 di notte, e alcuni parcheggi fino alle 3. Sono in servizio i bus notturni METROPOLITANE E PARCHEGGI Giovedì 31 dicembre tutte le linee metropolitane seguono l’orario del sabato . Le lin",
+      "startDate": "2026-12-21T15:59:46.000Z",
       "endDate": null,
       "affectedServices": [
         "M1"
       ],
       "severity": "high",
-      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus54e55fermatacancellata.aspx",
+      "url": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Natale,Capodanno,Epifaniaorarieservizidurantelefeste26.aspx",
       "guaranteedBands": null,
-      "id": "atm-2026-12-21-bus-54-e-55-fermata-cancellata"
+      "id": "atm-2026-12-21-orari-e-servizi-durante-le-feste"
     },
     {
       "source": "atm",
