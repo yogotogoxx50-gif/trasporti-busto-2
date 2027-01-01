@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T14:58:13.560Z",
+  "lastUpdated": "2027-01-01T15:27:57.463Z",
   "windowDays": 14,
   "alerts": [
     {
       "source": "atm",
       "type": "disruption",
       "title": "Orari e servizi durante le feste",
-      "description": "In questa pagina trovate tutto quello che c’è da sapere per spostarsi con i mezzi pubblici fino all’Epifania. La notte del 31 dicembre le metropolitane e alcuni parcheggi sono aperti fino a tarda notte in occasione del concerto in piazza Duomo. La notte di San Silvestro le metropolitane restano aperte fino alle 2 di notte, e alcuni parcheggi fino alle 3. Sono in servizio i bus notturni METROPOLITANE E PARCHEGGI Giovedì 31 dicembre tutte le linee metropolitane seguono l’orario del sabato . Le lin",
+      "description": "In questa pagina trovate tutto quello che c’è da sapere per spostarsi con i mezzi pubblici fino all’Epifania. Orari delle metropolitane 2, 3 e 6 gennaio : tutte le linee seguono l’orario festivo. 4 e 5 gennaio : tutte le linee seguono l’orario del sabato. Il 1° gennaio le linee M4 e M5 seguono l’orario festivo. Le linee M1, M2 e M3 seguono un orario festivo programmato per il solo giorno di Capodanno: - Linea M1 - Linea M2 - Linea M3 Orari di bus, tram e filobus 4 e 5 gennaio: le linee 709, 926 ",
       "startDate": "2026-12-21T15:59:46.000Z",
       "endDate": null,
       "affectedServices": [
